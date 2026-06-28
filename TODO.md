@@ -1,0 +1,12 @@
+- [ ] Scaffold React Router app structure (routes for Home/About/Services/Portfolio/Gallery/Testimonials/Contact)
+- [ ] Create reusable layout components: Sticky Navbar, Footer, SectionHeading, Container
+- [ ] Implement Home page sections: Luxury Hero, Animated Statistics, Image Gallery (lightbox), Portfolio filter, Before & After, Reviews grid
+- [ ] Implement Testimonials page with video testimonials
+- [ ] Implement Contact page: contact form + Google Map embed
+- [ ] Add WhatsApp floating button
+- [ ] Add performance/UX: lazy loading images, smooth animations (Framer Motion), reveal-on-scroll helper
+- [ ] Add SEO: upgrade index.html meta + route titles
+- [ ] Add assets pipeline: create public/vmr-assets and wire all images/videos/logo via constants
+- [ ] Add Netlify + Vercel config files
+- [ ] Add README + deployment guide
+- [ ] Build production and generate production ZIP

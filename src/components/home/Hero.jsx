@@ -4,12 +4,17 @@ import ScrollIndicator from "./ScrollIndicator";
 
 export default function Hero() {
   return (
-    <section className="relative h-screen w-full overflow-hidden">
-      {/* Background Image Slider */}
+    <section className="relative min-h-screen overflow-hidden">
+      {/* Background Slider */}
       <HeroSlider />
 
-      {/* Hero Content */}
-      <HeroContent />
+      {/* Dark Overlay */}
+      <div className="absolute inset-0 bg-black/55 z-10" />
+
+      {/* Content */}
+      <div className="relative z-20 pt-24 lg:pt-28">
+        <HeroContent />
+      </div>
 
       {/* Scroll Indicator */}
       <ScrollIndicator />

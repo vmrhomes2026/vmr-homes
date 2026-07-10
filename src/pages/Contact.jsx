@@ -1,9 +1,15 @@
+import ContactHero from "../components/contact/ContactHero";
+import ContactInfoSection from "../components/contact/ContactInfoSection";
+import ContactForm from "../components/contact/ContactForm";
+import GoogleMap from "../components/contact/GoogleMap";
+
 export default function Contact() {
-    return (
-        <div className="container mx-auto py-20 text-center">
-            <h1 className="text-5xl font-bold">
-                Contact
-            </h1>
-        </div>
-    );
+  return (
+    <>
+      <ContactHero />
+      <ContactInfoSection />
+      <ContactForm />
+      <GoogleMap />
+    </>
+  );
 }

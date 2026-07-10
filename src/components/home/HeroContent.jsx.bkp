@@ -1,0 +1,132 @@
+import { motion } from "framer-motion";
+import { FaArrowRight, FaPhoneAlt } from "react-icons/fa";
+import { useNavigate } from "react-router-dom";
+
+import Button from "../common/Button";
+
+export default function HeroContent() {
+  const navigate = useNavigate();
+
+  return (
+    <div className="relative z-20 flex min-h-screen items-center">
+      <div className="container mx-auto px-6 lg:px-12 max-w-3xl">
+
+        {/* Small Heading */}
+        <motion.p
+          initial={{ opacity: 0, y: 25 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="mb-4 uppercase tracking-[8px] text-primary text-sm md:text-base font-medium"
+        >
+          Luxury Interior Design
+        </motion.p>
+
+        {/* Company Name */}
+        <motion.h1
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.2, duration: 0.7 }}
+          className="font-serif leading-none"
+        >
+          <span
+            className="
+              bg-gradient-to-r
+              from-yellow-300
+              via-yellow-500
+              to-amber-700
+              bg-clip-text
+              text-transparent
+              text-6xl
+              md:text-7xl
+              lg:text-8xl
+              font-bold
+            "
+          >
+            VMR
+          </span>
+
+          <span
+            className="
+              ml-3
+              text-luxury
+              text-5xl
+              md:text-6xl
+              lg:text-7xl
+              font-semibold
+            "
+          >
+            Homes
+          </span>
+        </motion.h1>
+
+        {/* Divider */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.4 }}
+          className="mt-7 flex items-center gap-4"
+        >
+          <div className="h-px w-20 bg-primary"></div>
+
+          <div className="h-2 w-2 rounded-full bg-primary"></div>
+
+          <div className="h-px w-20 bg-primary"></div>
+        </motion.div>
+
+        {/* Tagline */}
+        <motion.div
+          initial={{ opacity: 0, y: 25 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.5 }}
+          className="mt-8"
+        >
+          <h2 className="font-serif text-3xl md:text-4xl text-luxury">
+            Crafted with Vision
+          </h2>
+
+          <h2 className="font-serif text-3xl md:text-4xl text-primary mt-2">
+            Built with Soul
+          </h2>
+        </motion.div>
+
+        {/* Description */}
+        <motion.p
+          initial={{ opacity: 0, y: 25 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.7 }}
+          className="mt-8 max-w-xl text-lg leading-8 text-gray-300"
+        >
+          Transform your home into a timeless masterpiece with bespoke
+          interiors, modular kitchens, luxurious wardrobes, TV units,
+          elegant false ceilings, pooja units, and sophisticated living
+          spaces crafted with precision, creativity, and uncompromising
+          attention to detail.
+        </motion.p>
+
+        {/* Buttons */}
+        <motion.div
+          initial={{ opacity: 0, y: 25 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.9 }}
+          className="mt-10 flex flex-wrap gap-5"
+        >
+          <Button
+            onClick={() => navigate("/portfolio")}
+            icon={<FaArrowRight />}
+          >
+            Explore Portfolio
+          </Button>
+
+          <Button
+            variant="secondary"
+            href="tel:+919000318389"
+            icon={<FaPhoneAlt />}
+          >
+            Call Now
+          </Button>
+        </motion.div>
+
+      </div>
+    </div>
+  );
+}

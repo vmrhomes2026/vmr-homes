@@ -1,9 +1,21 @@
+import TestimonialsHero from "../components/testimonials/TestimonialsHero";
+import VideoTestimonials from "../components/testimonials/VideoTestimonials";
+import ReviewsSection from "../components/testimonials/ReviewsSection";
+import ClientStats from "../components/testimonials/ClientStats";
+import TestimonialsCTA from "../components/testimonials/TestimonialsCTA";
+
 export default function Testimonials() {
-    return (
-        <div className="container mx-auto py-20 text-center">
-            <h1 className="text-5xl font-bold">
-                Testimonials
-            </h1>
-        </div>
-    );
+  return (
+    <>
+      <TestimonialsHero />
+
+      <VideoTestimonials />
+
+      <ReviewsSection />
+
+      <ClientStats />
+
+      <TestimonialsCTA />
+    </>
+  );
 }
